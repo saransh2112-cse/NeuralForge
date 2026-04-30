@@ -1,0 +1,134 @@
+\documentclass[a4paper,7.2pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+
+\pagestyle{empty}
+% Margins
+\addtolength{\oddsidemargin}{-0.80in}
+\addtolength{\textwidth}{1.6in}
+\addtolength{\topmargin}{-0.90in}
+\addtolength{\textheight}{1.9in}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+% Compact lists
+\setlist[itemize]{noitemsep, topsep=0pt, leftmargin=*, parsep=0pt, partopsep=0pt, itemsep=0pt}
+% Section formatting with DARK BLUE
+\titleformat{\section}
+{\small\bfseries\color{blue!60!black}}
+{}{0em}{}[\color{blue!60!black}\titlerule]
+% CENTRALIZED SPACING CONTROL
+\titlespacing{\section}{0pt}{2pt}{3pt}
+\setlength{\lineskip}{0pt}
+\setlength{\lineskiplimit}{0pt}
+\begin{document}
+%----------HEADER----------
+\begin{center}
+{\large \textbf{\color{blue!60!black} SARANSH GUPTA}}\\[0pt]
+{\footnotesize Data Scientist \textbar{} AI Engineer}\\[0pt]
+\footnotesize
+Faridabad, Haryana \textbar{}
+\href{mailto:saranshgupta2112@gmail.com}{saranshgupta2112@gmail.com} \textbar{}
+7291812344 \textbar{}
+\href{https://linkedin.com/in/saransh-Gupta21}{LinkedIn} \textbar{}
+\href{https://github.com/saransh2112-cse}{GitHub}
+\end{center}
+\vspace{-5pt}
+%----------SUMMARY----------
+\section{Summary}
+\vspace{0pt}
+{\footnotesize Data Scientist with experience building \textbf{end-to-end ML systems} and \textbf{multi-agent AI architectures}. Skilled in \textbf{predictive modeling}, \textbf{LLM integration}, and designing \textbf{scalable data pipelines} with monitoring and deployment capabilities. Strong foundation in statistics, data engineering, and real-world problem solving.}
+\vspace{-1pt}
+%----------EDUCATION----------
+\section{Education}
+\vspace{0pt}
+{\footnotesize \textbf{B.E. CSE-AIML, Chandigarh University} \hspace{1cm} CGPA: \textbf{7.58/10} \hfill {\small \textbf{2020 -- 2024}}}
+\vspace{-1pt}
+%----------EXPERIENCE----------
+\section{Experience}
+\vspace{0pt}
+{\footnotesize \fontsize{8}{9}\selectfont\textbf{\color{blue!80!black}Data Engineer / Data Scientist, HRS Group} \hfill \textbf{Jul 2024 -- Present} \\
+\textit{Mohali, India} --- \textbf{Corporate travel management AI platform}
+
+\vspace{0pt}
+\textit{\textbf{\underline{AI Copilot \& Conversational Intelligence}}} \\[-4pt]
+\begin{itemize}
+\item Architected and scaled an \textbf{AI-powered Copilot platform} unifying \textbf{4+ enterprise data sources} (audit, HPO, performance, persona) into a single decision-support layer, replacing \textbf{manual reporting workflows} and cutting insight turnaround from hours to \textbf{real-time}.
+\item Engineered \textbf{RAG pipelines} on \textbf{AWS (S3, Lambda, Bedrock, OpenSearch)} enabling travel managers to query program data in \textbf{natural language}; deployed \textbf{multi-agent MCP architecture} that classifies queries across 3 tiers (simple, strategic, hierarchical), reducing average query resolution time by \textbf{\textasciitilde 40\%}.
+\item Integrated and customized \textbf{OpenWebUI} into the HRSQ chatbot with feedback loops and tool-use capabilities, onboarding \textbf{50+ technical and non-technical users} across client organizations.
+\end{itemize}
+
+\vspace{0pt}
+\textit{\textbf{\underline{Hotel Intelligence \& Inventory Matching}}} \\[-4pt]
+\begin{itemize}
+\item Spearheaded a \textbf{hotel matching system} combining \textbf{geospatial features} with metadata and \textbf{vector search (Qdrant)}, mapping \textbf{10,000+ external hotels} to HRS inventory and reducing onboarding time by \textbf{60\%}.
+\item Delivered \textbf{strategic recommendation engines} for hotel exchange and parameter optimization, directly contributing to \textbf{measurable cost savings} and improved policy compliance across \textbf{5+ enterprise travel programs}.
+\end{itemize}
+
+\vspace{0pt}
+\textit{\textbf{\underline{Program Optimization \& Decision Automation}}} \\[-4pt]
+\begin{itemize}
+\item Launched \textbf{program visualization modules} enabling clients to define \textbf{objective functions} (savings, safety, satisfaction) and optimize procurement strategies using HPO tools, reducing manual configuration effort by \textbf{35\%}.
+\item Produced \textbf{insight-driven dashboards} surfacing \textbf{performance gaps}, procurement opportunities, and sustainability metrics; orchestrated end-to-end workflows triggering procurement actions and tickets, saving \textbf{8+ hours/week} of analyst time.
+\item Established \textbf{secure authentication} and API integrations via \textbf{AWS Cognito} within a \textbf{VPC-based architecture}, achieving \textbf{zero security incidents} post-deployment.
+\end{itemize}
+
+\vspace{0pt}
+\fontsize{8}{9}\selectfont\textbf{\color{blue!80!black}Machine Learning Engineer (Python Developer), Pkare Innovations Pvt. Ltd. / NeoQ Healthcare} \hfill \textbf{Nov 2023 -- Jul 2024} \\
+\textit{Virtual} --- \textbf{Health-tech vitals monitoring}
+
+\vspace{2pt}
+\textit{\textbf{\underline{Model Development \& Signal Processing}}} \\[-4pt]
+\begin{itemize}
+\item Trained \textbf{deep learning models} (\textbf{1D-CNN, Variational Autoencoders}) for \textbf{biomedical signal classification} on \textbf{10,000+ PPG samples}, achieving \textbf{95\% validation accuracy}, \textbf{93\% test accuracy}, and \textbf{F1-score of 0.94} (\textbf{96\% precision}, \textbf{92\% recall}).
+\item Crafted an advanced \textbf{feature engineering pipeline} using \textbf{PCA} (reduced dimensions from \textbf{128 to 32}), \textbf{autoencoders}, and wavelet transforms, boosting model accuracy by \textbf{30\%} and cutting computation time by \textbf{40\%}.
+\end{itemize}
+
+\vspace{0pt}
+\textit{\textbf{\underline{Pipeline Engineering \& Productionization}}} \\[-4pt]
+\begin{itemize}
+\item Constructed \textbf{end-to-end ML pipelines} for \textbf{time-series biomedical data} (preprocessing, feature extraction, training, evaluation) across \textbf{3 model variants}; applied \textbf{5-fold cross-validation} and \textbf{Bayesian hyperparameter tuning}, improving generalization by \textbf{15\%} for production scalability.
+\end{itemize}}
+\vspace{2pt}
+%----------PROJECTS----------
+\section{Projects}
+\vspace{0pt}
+{\footnotesize
+\vspace{1pt}
+\fontsize{8}{9}\selectfont\textbf{\color{blue!80!black}NeuroTrade} \hfill \textbf{\color{blue!80!black}Python, ML, GPT-4o, FastAPI, Docker}\\[-4pt]
+\begin{itemize}
+\item Conceptualized a \textbf{multi-agent AI system} for systematized financial decision-making, integrating \textbf{LLMs} with ML-based predictive models across \textbf{5+ signal types}.
+\item Constructed \textbf{end-to-end ML pipelines} covering data ingestion, feature engineering, model training, evaluation, and deployment for \textbf{NSE} market data at \textbf{daily and intraday} granularity.
+\item Executed \textbf{backtesting} across \textbf{3+ years} of historical data and holdout validation, achieving \textbf{Sharpe ratio improvement of 0.4} over baseline strategies.
+\item Leveraged \textbf{GPT-4o} to generate natural-language explanations for model outputs, reducing time-to-insight for non-technical users by an estimated \textbf{50\%}.
+\item Established modular data pipelines for \textbf{NSE} and \textbf{3 external data sources}, ensuring scalable and consistent data processing with \textbf{$<$2s latency}.
+\item Streamlined model training workflows using \textbf{cross-validation} and \textbf{hyperparameter tuning}, reducing training iteration cycles by \textbf{30\%}.
+\item Instituted \textbf{monitoring, drift detection}, and mechanized retraining pipelines, maintaining model performance within \textbf{5\% of baseline} in production over \textbf{3+ months}.
+\item Delivered an \textbf{API-based inference layer} using FastAPI with containerized deployment via \textbf{Docker}, supporting \textbf{100+ requests/minute} with \textbf{$<$200ms} response time.
+\end{itemize}
+\vspace{0pt}
+\fontsize{8}{9}\selectfont\textbf{\color{blue!80!black}NeuroClaim AI} \hfill \textbf{\color{blue!80!black}FHIR, RAG, FAISS, Python}\\[-4pt]
+\begin{itemize}
+\item Formulated a \textbf{healthcare claims intelligence system} using \textbf{FHIR} standards to enable interoperable data ingestion across \textbf{4+ medical systems}.
+\item Deployed a \textbf{Retrieval-Augmented Generation (RAG)} pipeline using \textbf{FAISS} across a \textbf{50,000+ document} knowledge base, reducing claim validation latency by \textbf{35\%}.
+\item Structured \textbf{end-to-end data pipelines} with lineage tracking and auditable outputs, achieving \textbf{100\% traceability} for regulatory compliance across all processed claims.
+\item Incorporated \textbf{explainability} and logging mechanisms providing transparency for \textbf{3 governance tiers}, supporting audit readiness with zero manual intervention.
+\item Slashed \textbf{manual review effort by 40\%} and improved \textbf{triage accuracy by 25\%} through computerized recommendation systems.
+\item Scaled \textbf{retrieval and inference workflows} to handle \textbf{1,000+ claims/day}, supporting real-time decision-making with \textbf{sub-second} response times.
+\end{itemize}}
+\vspace{2pt}
+%----------SKILLS----------
+\section{Technical Skills}
+\vspace{0pt}
+{\footnotesize
+\textbf{Languages:} Python, SQL, PySpark \\ \textbf{Databases:} PostgreSQL, MySQL, SQL Server, DB2, Exasol \\
+\textbf{GenAI \& LLMOps:} RAG, Prompt Engineering, Hallucination Management, Agentic AI, LangChain, LlamaIndex, LangGraph, OpenAI API, Hugging Face Transformers, Fine-tuning \\
+\textbf{Machine Learning / Deep Learning:} scikit-learn, TensorFlow, XGBoost, 1D-CNN, Autoencoders, PCA, Feature Engineering, Time-Series Modeling, Model Evaluation \\
+\textbf{Data Engineering:} ETL Pipelines, PySpark, Data Modeling, Data Warehousing, Workflow Orchestration (Airflow), API Development \\
+\textbf{Cloud \& Infrastructure:} AWS (S3, Lambda, ECS, Athena, EMR, Step Functions, SNS, EventBridge, RDS, Aurora, OpenSearch, Bedrock), VPC \\
+\textbf{Tools \& Frameworks:} FastAPI, Docker, GitLab, Superset, OpenWebUI, QuickSight, MicroStrategy \\
+\textbf{Data \& Visualization:} Pandas, NumPy, EDA, Statistics, Tableau, Power BI, Matplotlib, Seaborn}
+\end{document}

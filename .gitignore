@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Python environments
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Local data & secrets
+.env
+*.db
+*.csv
+debug_response.txt
+outputs/
+temp_pdf/
+
+# OS files
+.DS_Store
+Thumbs.db
